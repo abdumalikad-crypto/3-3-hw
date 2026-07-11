@@ -1,0 +1,36 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "nik": "mercedes",
+      "price": "120000",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjsd0qw7EllSs6rZpaR9OdTVHRoUz7kJs_zjlzJSKnew&s=10"
+    },
+    {
+      "id": "2",
+      "nik": "porches",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8t3vEafyrHJcdd0QUQXsPwJqYeBqnqfQ650uNrgYfXQ&s=10",
+      "price": "80000"
+    },
+    {
+      "id": "3",
+      "nik": "bmw",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZGCSLkYdVmrbklhwr0qWS7BMNtNfK8pt_f8-Wxudk6w&s",
+      "price": "323225"
+    },
+     {
+      "id": "4",
+      "nik": "tesla",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWtoQnTXhOO7b-cOQqqvc3n5Xf8NnZZcHMTR29tQA3gw&s=10",
+      "price": "900000"
+    },
+     {
+      "id": "5",
+      "nik": "ferrari",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7OZygIP6Z_2x4tK3wRS0TeGFhY0Gj0JyWstczY-jJw&s",
+      "price": "400000"
+    }
+    
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
